@@ -9,8 +9,8 @@ Ressources for Deep Learning Course (VSE).
 
 ## Ressources:
 - Session 1: Numpy Neural Networks
-  - Slides
-  - Notebook
+  - [Slides](Session1/Slides.pptx)
+  - [Notebook](Session1/numpy_networks.ipynb)
   - Notebook solutions
 - Session 2: PyTorch
   - Slides
