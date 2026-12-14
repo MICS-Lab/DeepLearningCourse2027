@@ -13,8 +13,8 @@ Ressources for Deep Learning Course (VSE).
   - [Notebook](Session1/numpy_networks.ipynb)
   - Notebook solutions
 - Session 2: PyTorch
-  - Slides
-  - Notebook
+  - [Slides](Session2/Slides.pptx)
+  - [Notebook](Session2/numpy_to_torch.ipynb)
   - Notebook solutions
 - Session 3: Width vs Depth
   - Slides
