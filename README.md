@@ -4,7 +4,7 @@ Ressources for Deep Learning Course (VSE).
 
 ## Kaggle:
 - [Fitting a real valued function](https://www.kaggle.com/competitions/dl-cs-2027-fitting-a-1-d-1-d-function-with-deep-learning/overview)
-- Binary image classification (glasses/no glasses)
+- [Binary image classification (glasses/no glasses)](https://www.kaggle.com/competitions/dl-cs-2027-binary-classification-glasses-no-glasses/overview)
 - Phone sensor activity recognition
 
 ## Ressources:
