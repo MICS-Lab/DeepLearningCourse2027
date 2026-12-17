@@ -18,8 +18,8 @@ Ressources for Deep Learning Course (VSE).
   - [Notebook](Session2/numpy_to_torch.ipynb)
   - Notebook solutions
 - Session 3: Width vs Depth
-  - Slides
-  - Notebook
+  - [Slides](Session3/Slides.pptx)
+  - [Notebook](Session3/width_vs_depth.ipynb)
   - Notebook solutions
 - Session 4: Classic task setup
   - Slides
