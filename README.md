@@ -6,6 +6,7 @@ Ressources for Deep Learning Course (VSE).
 - [Fitting a real valued function](https://www.kaggle.com/competitions/dl-cs-2027-fitting-a-1-d-1-d-function-with-deep-learning/overview)
 - [Binary image classification (glasses/no glasses)](https://www.kaggle.com/competitions/dl-cs-2027-binary-classification-glasses-no-glasses/overview)
 - [Phone sensor activity recognition](https://www.kaggle.com/competitions/dl-cs-2027-activity-recognition-from-phone-sensors/overview)
+- [ArmyStrategies](https://www.kaggle.com/competitions/dl-cs-2027-army-strategies/overview)
 
 ## Ressources:
 - Session 1: Numpy Neural Networks
@@ -16,7 +17,7 @@ Ressources for Deep Learning Course (VSE).
 - Session 2: PyTorch
   - [Slides](Session2/Slides.pptx)
   - [Notebook](Session2/numpy_to_torch.ipynb)
-  - Notebook solutions
+  - [Notebook solutions](Session2/numpy_to_torch-solutions.ipynb)
 - Session 3: Width vs Depth
   - [Slides](Session3/Slides.pptx)
   - [Notebook](Session3/width_vs_depth.ipynb)
