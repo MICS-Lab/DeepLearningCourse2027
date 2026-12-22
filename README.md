@@ -23,8 +23,8 @@ Ressources for Deep Learning Course (VSE).
   - [Notebook](Session3/width_vs_depth.ipynb)
   - Notebook solutions
 - Session 4: Classic task setup
-  - Slides
-  - Notebook
+  - [Slides](Session4/Slides.pptx)
+  - [Notebook](Session4/pytorch_practice.ipynb)
   - Notebook solutions
 - Session 5: Layers types (linear, convolutions, pooling, softmax)
   - Slides
