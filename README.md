@@ -27,8 +27,8 @@ Ressources for Deep Learning Course (VSE).
   - [Notebook](Session4/pytorch_practice.ipynb)
   - Notebook solutions
 - Session 5: Layers types (linear, convolutions, pooling, softmax)
-  - Slides
-  - Notebook
+  - [Slides](Session5/Slides.pptx)
+  - [Notebook](Session5/linear_vs_conv.ipynb)
   - Notebook solutions
 - Session 6: Words Embeddings & RNN
   - Slides
